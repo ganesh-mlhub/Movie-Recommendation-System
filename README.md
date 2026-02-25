@@ -16,4 +16,11 @@ The system uses CountVectorizer to convert genres into numbers and cosine simila
 2. Run: python -m streamlit run app.py
 
 ## Output
+
 The system shows 5 recommended movies based on selected movie.
+
+NOTE:
+The similarity.pkl file is not uploaded due to large size.
+To generate it, run the following command:
+
+python model.py
